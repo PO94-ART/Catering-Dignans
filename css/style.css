@@ -1,0 +1,128 @@
+* {
+	box-sizing: border-box;
+}
+
+@font-face {
+	font-family: 'Lora';
+	src: url('../font/Lora-VariableFont_wght.ttf') format('truetype');
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+/* home page styles */
+
+body {
+	font-family: 'Lora', serif;
+	background-color: #F7F5ED;	
+}
+
+hr {
+	border: 1px solid, #a3a7a5;
+	width: 100%;
+	
+}
+.container.header-layout {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+/* logo style */
+
+.logo-container {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+}
+
+/* Site name style */
+
+
+.site-name {
+	font-size: 2rem;
+	font-weight: 500;
+	text-decoration: none;
+	color: #203C30;
+}
+
+/* Navigation style */
+
+.nav-list {
+	display: flex;
+	justify-content: space-between;
+	gap: 2rem;
+	align-items: center;
+	list-style: none;
+}
+
+.nav-list a {
+	text-decoration: none;
+	color: #203C30;
+	font-size: 1.2rem;
+	transition: color 0.3s ease-in-out;
+}
+
+.nav-list a:hover {
+	color: #A3B18A;
+}
+
+/* Main  */
+
+main {
+	width: 1020px;
+	margin: 0 auto;
+}
+
+.hero {
+	margin: 80px 0;
+	display: flex;
+	justify-content: space-between;
+	gap: 2rem;
+}
+
+.section-label {
+	font-size: 1rem;
+	font-weight: 600;
+	color: #A05238;
+	margin-bottom: 0.5rem;
+}
+
+.hero-content h1 {
+	font-size: 3rem;
+	font-weight: 500;
+	color: #203C30;
+	margin: 30px 0;
+}
+
+.hero-content p {
+	font-size: 1rem;
+	line-height: 1.5;
+	margin-bottom: 30px;
+}
+
+.hero-content > p:last-child{
+	color: #203C30;
+}
+
+.hero-image img {
+	display: block;
+	border-radius: 80px 20px 20px 20px;
+}
+
+.button {
+	display: inline-block;
+	padding: 0.75rem 1.5rem;
+	background-color: #A3B18A;
+	color: #203C30;
+	font-size: 1rem;
+	font-weight: 500;
+	text-decoration: none;
+	border-radius: 20px;
+	transition: background-color 0.3s ease-in-out;
+}
+
+.button:hover {
+	background-color: #A05238;
+	color: #F7F5ED;
+}
