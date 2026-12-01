@@ -193,3 +193,25 @@ main {
 	color: #203C30;
 	margin-top: 10px;
 }
+
+.information-allergy {
+	display: flex;
+	background-color: #E6EBDD;
+	border-radius: 20px;
+	align-items: center;
+	gap: 5px;
+	margin: 30px 0 80px 0;
+}
+
+ .fa-leaf {
+    color: #203C30;
+    font-size: 20px;
+		margin: 10px;
+}
+
+.information-allergy p {
+	font-size: 1rem;
+	line-height: 1.5;
+	color: #203C30;
+	margin: 10px 10px;
+}
