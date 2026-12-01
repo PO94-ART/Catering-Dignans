@@ -70,7 +70,7 @@ hr {
 /* Main  */
 
 main {
-	width: 1020px;
+	width: 920px;
 	margin: 0 auto;
 }
 
@@ -82,27 +82,35 @@ main {
 }
 
 .section-label {
-	font-size: 1rem;
-	font-weight: 600;
+	font-size: 1.5rem;
+	font-weight: 500;
 	color: #A05238;
 	margin-bottom: 0.5rem;
 }
 
 .hero-content h1 {
 	font-size: 3rem;
+	line-height: 1.5;
 	font-weight: 500;
 	color: #203C30;
 	margin: 30px 0;
 }
 
 .hero-content p {
+	font-weight: 500;
 	font-size: 1rem;
 	line-height: 1.5;
 	margin-bottom: 30px;
+	
 }
 
 .hero-content > p:last-child{
-	color: #203C30;
+	font-weight: 500;
+	font-size: 1rem;
+	line-height: 1.5;
+	margin-bottom: 30px;
+	color:#203C30;
+	
 }
 
 .hero-image img {
@@ -117,6 +125,7 @@ main {
 	color: #203C30;
 	font-size: 1rem;
 	font-weight: 500;
+	line-height: 1.5;
 	text-decoration: none;
 	border-radius: 20px;
 	transition: background-color 0.3s ease-in-out;
@@ -125,4 +134,61 @@ main {
 .button:hover {
 	background-color: #A05238;
 	color: #F7F5ED;
+}
+
+.about-home-page-content {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 2rem;
+	/* margin-bottom: 20px; */
+}
+
+.home-page-heading h2 {
+	font-size: 2rem;
+	font-weight: 500;
+	line-height: 1.5;
+	color: #203C30;
+}
+
+.home-page-intro p {
+	font-size: 1.5rem;
+	line-height: 1.5;
+	color: #a05238;
+}
+
+/* services grid */
+
+.container.services-grid-content {
+	display: flex;
+	justify-content: space-between;
+	gap: 2rem;
+	margin-top: 20px;
+}
+
+.image-wrap {
+	width: auto;
+	height: 300px;
+}
+
+.image-wrap img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: 20px;
+}
+
+.service-item h3 {
+	font-size: 1.5rem;
+	font-weight: 500;
+	line-height: 1.5;
+	color: #203C30;
+	margin-top: 10px;
+}
+
+.service-item p {
+	font-size: 1rem;
+	line-height: 1.5;
+	color: #203C30;
+	margin-top: 10px;
 }
