@@ -74,8 +74,7 @@ main {
 	margin: 0 auto;
 }
 
-.hero,
-.find-us-container {
+.hero{
 	margin: 80px 0;
 	display: flex;
 	justify-content: space-between;
@@ -84,7 +83,8 @@ main {
 
 .section-label {
 	font-size: 1.5rem;
-	font-weight: 500;
+	line-height: 1.5;
+	font-weight: 400;
 	color: #A05238;
 	margin-bottom: 0.5rem;
 }
@@ -98,14 +98,6 @@ main {
 }
 
 .hero-content p {
-	font-weight: 500;
-	font-size: 1rem;
-	line-height: 1.5;
-	margin-bottom: 30px;
-	
-}
-
-.hero-content > p:last-child{
 	font-weight: 500;
 	font-size: 1rem;
 	line-height: 1.5;
@@ -146,7 +138,7 @@ main {
 }
 
 .home-page-heading h2 {
-	font-size: 2rem;
+	font-size: 2.2rem;
 	font-weight: 500;
 	line-height: 1.5;
 	color: #203C30;
@@ -195,6 +187,8 @@ main {
 	margin-top: 10px;
 }
 
+/* Allergy information */
+
 .information-allergy {
 	display: flex;
 	background-color: #E6EBDD;
@@ -217,7 +211,252 @@ main {
 	margin: 10px 10px;
 }
 
-.find-us-content-wrap {
+/* Find us */
+
+.find-us-container {
+	margin: 80px 0;
+	display: flex;
+	justify-content: space-between;
+	gap: 125px;
+}
+
+.find-us-image {
+	width: 600px;
+	height: 350px;
+}
+
+.find-us-image img {
 	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: 20px 20px 80px 20px;
+}
+
+.find-us-content-wrap h2 {
+	font-size: 2.2rem;
+	font-weight: 500;
+	line-height: 1.5;
+	color: #203C30;
+	margin: 0 0 20px 0;
+} 
+
+.find-us-content-wrap h3 {
+	font-size: 1.5rem;
+	font-weight: 500;
+	line-height: 1.5;
+	color: #203C30;
+}
+
+.find-us-content-wrap p {
+	font-size: 1rem;
+	line-height: 1.5;
+	color: #203C30;	
+}
+
+/* Offer */
+
+.offer-container {
+	display: flex;
+	justify-content: space-between;
 	align-items: center;
+	gap: 80px;
+	margin-top: 30px;
+	background-color: #a3b18a;
+	border-radius: 20px;
+}
+
+.offer-image {
+	width: 300px;
+	height: 200px;
+}
+
+.offer-image img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: 20px 0 0 20px;
+}
+
+.offer-content {
+	margin: 10px;
+}
+
+.offer-content h3{
+	font-size: 1rem;
+	font-weight: 500;
+	line-height: 1.5;
+	color: #203C30;
+	margin-bottom: 10px;
+}
+
+.offer-content h2 {
+	font-size: 1.5rem;
+	font-weight: 500;
+	line-height: 1.5;
+	color: #203C30;
+	margin-bottom: 10px;
+}
+
+.offer-content p {
+	font-size: 1rem;
+	line-height: 1.5;
+	color: #203C30;
+	margin-bottom: 10px;
+}
+
+
+/* footer */
+
+footer {
+    width: 100%;
+    background-color: #f7f5ed;
+    color: #263d2e;
+}
+
+/* TOP FOOTER */
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr 1.2fr;
+    gap: 60px;
+		margin-top: 80px;
+    padding: 40px 50px 40px 50px;
+    background-color: #e7ebdf;
+}
+
+/* FIRST COLUMN */
+
+.site-info h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+		margin: 0;
+    /* margin-bottom: 12px; */
+    color: #315b43;
+    letter-spacing: 0.3px;
+}
+
+.site-info h2 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 1.1;
+    /* margin-bottom: 12px; */
+    max-width: 260px;
+}
+
+.site-info p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #666b60;
+    max-width: 280px;
+}
+
+/* FOOTER HEADINGS */
+
+.footer-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.footer-heading i {
+    font-size: 15px;
+    color: #315b43;
+}
+
+.footer-heading h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* OPENING TIMES */
+
+.time-info p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #555b51;
+}
+
+.time-info p:nth-of-type(3),
+.time-info p:nth-of-type(4) {
+    font-weight: 600;
+    color: #263d2e;
+}
+
+/* CONTACT INFO */
+
+.contact-info p:first-of-type {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.contact-info p:nth-of-type(2) {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #777b70;
+    margin-bottom: 14px;
+}
+
+.footer-link {
+    display: inline-block;
+    text-decoration: none;
+    color: #a05238;
+    font-size: 1rem;
+		font-weight: 600;
+}
+
+.footer-link i {
+    font-size: 9px;
+    margin-left: 4px;
+}
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px 10px 50px;
+    background-color:#d6dacf;
+}
+
+.footer-bottom h3 {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.footer-bottom p {
+    font-size: 10px;
+    color: #373935;
+}
+
+
+
+
+
+
+
+
+
+/* MOBILE VERSION */
+
+@media (max-width: 768px) {
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 35px 7%;
+    }
+
+    .footer-bottom {
+        padding: 22px 7%;
+        gap: 20px;
+    }
+
 }
