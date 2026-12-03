@@ -581,6 +581,44 @@ main {
 	color:#203C30;	
 }
 
+/*  Our Achievements  */
+
+.our-achievements{
+	background-color: #203C30;
+	padding: 35px;
+	border-radius: 20px;
+}
+
+.statistic {
+	display: flex;
+	justify-content: space-between;
+	gap: 30px;
+	margin-top: 35px;
+}
+
+.november h3,
+.events h3 {
+	color: #F7F5ED;
+	font-size: 1.5rem;
+	font-weight: 400;
+	margin: 0;
+}
+
+.november h2,
+.events h2 {
+	color: #F7F5ED;
+	font-size: 2rem;
+	font-weight: 300;
+	margin: 20px 0;
+}
+
+.november p,
+.events p {
+	color: #F7F5ED;
+	font-weight: 300;
+	font-size: 1rem;
+	line-height: 1.5;
+}
 
 
 
