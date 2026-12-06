@@ -621,6 +621,86 @@ main {
 }
 
 
+/* Reviews */
+
+.guest-reviews {
+	margin-top: 80px;
+}
+
+.review-section {
+	display: flex;
+	justify-content: space-between;
+	gap: 30px;
+}
+
+.review {
+	background-color:#FFFDF8;
+	border: 1px solid #E5E2D8;
+	border-radius: 20px;
+	padding: 20px;
+}
+
+.guest-reviews h2 {
+	color: #203C30;
+	font-size: 2rem;
+	font-weight: 500;
+	margin: 20px 0;
+}
+
+.review p {
+	margin: 0;
+	color: #203C30;
+}
+
+.review h3 {
+	color: #203C30;
+	font-size: 1rem;
+	font-weight: 600;	
+}
+
+
+/* Booking section */
+
+.booking-container {
+	background-color: #203C30;
+	padding: 20px;
+	display: flex;
+	justify-content: space-between;
+	gap: 80px;
+	border-radius: 20px;
+	margin-top: 80px;
+}
+
+/* .booking-info {
+	width: 80%;
+} */
+
+.booking-info h3 {
+	margin-top: 0;
+}
+
+.booking-info h2 {
+	color: #F7F5ED;
+	font-size: 2rem;
+	font-weight: 300;
+	margin: 20px 0;
+}
+
+.booking-info p {
+	color: #F7F5ED;
+	font-weight: 300;
+	font-size: 1rem;
+	line-height: 1.5;
+}
+
+.registration{
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	padding: 20px;
+}
+
+
 
 
 
@@ -1013,6 +1093,181 @@ main {
 .offer-content p {
 	font-size: 0.95rem;
 }
+
+/* ABOUT PAGE */
+
+/* OUR STORY */
+
+.journey {
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+    padding: 20px;
+}
+
+.our-begining,
+.growing-table {
+    width: 100%;
+    margin: 10px 0;
+}
+
+.our-begining h2 {
+    font-size: 1.8rem;
+}
+
+.our-begining p {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.growing-table h2 {
+    font-size: 1.8rem;
+    margin: 15px 0;
+}
+
+.growing-table h3 {
+    font-size: 1.1rem;
+}
+
+.growing-table p {
+    font-size: 0.95rem;
+}
+
+
+
+/* OUR TEAM */
+
+.our-peple {
+    margin: 50px 0;
+}
+
+.our-peple h2 {
+    font-size: 1.8rem;
+}
+
+.meet-team {
+    flex-direction: column;
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.staff {
+    width: 100%;
+}
+
+.staff img {
+    height: 230px;
+		object-position: center 10%;
+}
+
+.team-details {
+    padding: 15px;
+}
+
+.team-details h3 {
+    font-size: 1.3rem;
+}
+
+.team-details h4 {
+    font-size: 1.1rem;
+}
+
+.team-details p {
+    font-size: 0.95rem;
+}
+
+/* OUR ACHIEVEMENTS */
+
+.our-achievements {
+    padding: 25px 18px;
+}
+
+.november h3 {
+    font-size: 1.2rem;
+}
+
+.november h2 {
+    font-size: 1.6rem;
+    margin: 15px 0;
+}
+
+.november p {
+    font-size: 0.9rem;
+}
+
+.statistic {
+    flex-wrap: wrap;
+    gap: 25px 10px;
+    margin-top: 25px;
+}
+
+.events {
+    flex: 1 1 40%;
+}
+
+.events h2 {
+    font-size: 1.8rem;
+    margin: 10px 0;
+}
+
+.events h3 {
+    font-size: 1rem;
+}
+
+.events p {
+    font-size: 0.85rem;
+}
+
+/* GUEST REVIEWS */
+
+.guest-reviews {
+    margin-top: 50px;
+}
+
+.guest-reviews h2 {
+    font-size: 1.8rem;
+}
+
+.review-section {
+    flex-direction: column;
+    gap: 20px;
+}
+
+.review {
+    padding: 18px;
+}
+
+.review p {
+    font-size: 0.9rem;
+}
+
+/* BOOKING SECTION */
+
+.booking-container {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 50px;
+    padding: 20px;
+}
+
+.booking-info h2 {
+    font-size: 1.7rem;
+}
+
+.booking-info p {
+    font-size: 0.95rem;
+}
+
+.registration {
+    padding: 0;
+    gap: 15px;
+}
+
+.button-offer {
+    text-align: center;
+}
+
+
 
 
 /* FOOTER */
