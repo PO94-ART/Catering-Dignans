@@ -701,6 +701,134 @@ main {
 }
 
 
+/* Menu- Page */
+
+.Menu-masthead {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-bottom: 30px;	
+}
+
+.Menu-masthead h2 {
+	font-size: 2.5rem;
+	font-weight: 500;
+	line-height: 1.5;
+  color: #203C30;
+	margin: 0;
+}
+
+.Menu-section {
+  padding: 40px 0 0 0;
+}
+
+.Menu-section h2 {
+  font-size: 2rem;
+	font-weight: 500;
+	line-height: 1.5;
+  color: #203C30;
+  margin-bottom: 20px;
+}
+
+.Menu-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.Menu-heading h2 {
+    margin: 0;
+}
+
+.print-menu {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: none;
+    color: #203C30;
+    font-family: 'Lora', serif;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.Menu-note {
+    font-size: 1rem;
+    color: #203C30;
+    margin-bottom: 20px;
+}
+
+/* Three Menu cards */
+
+.Menu-categories {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+	background-color: #FFFDF8;
+	border-radius: 10px;
+}
+
+.Menu-card {
+  flex: 1 1 250px;
+  /* background-color: #FFFDF8; */
+  /* border: 1px solid #E5E2D8; */
+  border-radius: 12px;
+  padding: 25px;
+	
+}
+
+.Menu-card h3 {
+  font-size: 1.5rem;
+	font-weight: 500;
+	line-height: 1.5;
+  color: #203C30;
+  margin-bottom: 15px;
+	border-bottom: 1px solid #E5E2D8;
+}
+
+/* Dish name, description and price */
+
+.Menu-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #E5E2D8;
+	
+}
+
+.Menu-description {
+  flex: 1;
+}
+
+.Menu-description h4 {
+	color: #203C30;
+  font-size: 1rem;
+	font-weight: 500;
+	line-height: 1.5;
+  margin-bottom: 5px;
+	margin-top: 0;
+}
+
+.Menu-description p {
+  font-size: 0.90rem;
+	font-weight: 400;
+  color: #3a3939;
+  line-height: 1.5;
+	letter-spacing: 1;
+}
+
+.Menu-price {
+  font-size: 1rem;
+	line-height: 1.5;
+  font-weight: 600;
+  color: #203C30;
+  white-space: nowrap;
+}
+
+
+
 
 
 
@@ -834,6 +962,18 @@ footer {
   font-size: 10px;
   color: #373935;
 }
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
