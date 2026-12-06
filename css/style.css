@@ -1253,38 +1253,38 @@ main {
 /* OUR STORY */
 
 .journey {
-    flex-direction: column;
-    gap: 10px;
-    margin: 0;
-    padding: 20px;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 20px;
 }
 
 .our-begining,
 .growing-table {
-    width: 100%;
-    margin: 10px 0;
+  width: 100%;
+  margin: 10px 0;
 }
 
 .our-begining h2 {
-    font-size: 1.8rem;
+  font-size: 1.8rem;
 }
 
 .our-begining p {
-    font-size: 0.95rem;
-    margin-bottom: 20px;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
 }
 
 .growing-table h2 {
-    font-size: 1.8rem;
-    margin: 15px 0;
+  font-size: 1.8rem;
+  margin: 15px 0;
 }
 
 .growing-table h3 {
-    font-size: 1.1rem;
+  font-size: 1.1rem;
 }
 
 .growing-table p {
-    font-size: 0.95rem;
+  font-size: 0.95rem;
 }
 
 
@@ -1292,134 +1292,243 @@ main {
 /* OUR TEAM */
 
 .our-peple {
-    margin: 50px 0;
+  margin: 50px 0;
 }
 
 .our-peple h2 {
-    font-size: 1.8rem;
+  font-size: 1.8rem;
 }
 
 .meet-team {
-    flex-direction: column;
-    gap: 25px;
-    margin: 30px 0;
+  flex-direction: column;
+  gap: 25px;
+  margin: 30px 0;
 }
 
 .staff {
-    width: 100%;
+  width: 100%;
 }
 
 .staff img {
-    height: 230px;
-		object-position: center 10%;
+  height: 230px;
+	object-position: center 10%;
 }
 
 .team-details {
-    padding: 15px;
+  padding: 15px;
 }
 
 .team-details h3 {
-    font-size: 1.3rem;
+  font-size: 1.3rem;
 }
 
 .team-details h4 {
-    font-size: 1.1rem;
+  font-size: 1.1rem;
 }
 
 .team-details p {
-    font-size: 0.95rem;
+  font-size: 0.95rem;
 }
 
 /* OUR ACHIEVEMENTS */
 
 .our-achievements {
-    padding: 25px 18px;
+  padding: 25px 18px;
 }
 
 .november h3 {
-    font-size: 1.2rem;
+  font-size: 1.2rem;
 }
 
 .november h2 {
-    font-size: 1.6rem;
-    margin: 15px 0;
+  font-size: 1.6rem;
+  margin: 15px 0;
 }
 
 .november p {
-    font-size: 0.9rem;
+  font-size: 0.9rem;
 }
 
 .statistic {
-    flex-wrap: wrap;
-    gap: 25px 10px;
-    margin-top: 25px;
+  flex-wrap: wrap;
+  gap: 25px 10px;
+  margin-top: 25px;
 }
 
 .events {
-    flex: 1 1 40%;
+  flex: 1 1 40%;
 }
 
 .events h2 {
-    font-size: 1.8rem;
-    margin: 10px 0;
+  font-size: 1.8rem;
+  margin: 10px 0;
 }
 
 .events h3 {
-    font-size: 1rem;
+  font-size: 1rem;
 }
 
 .events p {
-    font-size: 0.85rem;
+  font-size: 0.85rem;
 }
 
 /* GUEST REVIEWS */
 
 .guest-reviews {
-    margin-top: 50px;
+  margin-top: 50px;
 }
 
 .guest-reviews h2 {
-    font-size: 1.8rem;
+  font-size: 1.8rem;
 }
 
 .review-section {
-    flex-direction: column;
-    gap: 20px;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .review {
-    padding: 18px;
+  padding: 18px;
 }
 
 .review p {
-    font-size: 0.9rem;
+  font-size: 0.9rem;
 }
 
 /* BOOKING SECTION */
 
 .booking-container {
-    flex-direction: column;
-    gap: 15px;
-    margin-top: 50px;
-    padding: 20px;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 50px;
+  padding: 20px;
 }
 
 .booking-info h2 {
-    font-size: 1.7rem;
+  font-size: 1.7rem;
 }
 
 .booking-info p {
-    font-size: 0.95rem;
+  font-size: 0.95rem;
 }
 
 .registration {
-    padding: 0;
-    gap: 15px;
+  padding: 0;
+  gap: 15px;
 }
 
 .button-offer {
-    text-align: center;
+  text-align: center;
 }
+
+
+/* MENU PAGE */
+
+/* Printed menu container */
+
+.printed-Menu {
+  margin-top: 30px;
+}
+
+/* Menu heading */
+
+.Menu-masthead {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.Menu-masthead h2 {
+  font-size: 2rem;
+  margin-top: 15px;
+}
+
+.Menu-masthead h3 {
+  font-size: 1.1rem;
+}
+
+.Menu-masthead p {
+  font-size: 0.9rem;
+}
+
+/* Menu categories */
+
+.Menu-categories {
+	flex-direction: column;
+	gap: 20px;
+}
+
+/* Individual category cards */
+
+.Menu-card {
+	width: 100%;
+	flex: 1 1 auto;
+	padding: 15px;
+}
+
+.Menu-card img {
+	display: block;
+	width: 100%;
+	max-width: 224px;
+	height: auto;
+	object-fit: contain;
+	margin: 0 auto;
+}
+
+/* Category title */
+
+.Menu-card h3 {
+	font-size: 1.4rem;
+	margin: 15px 0;
+	padding-bottom: 8px;
+}
+
+/* Dish name, description and price */
+
+.Menu-item {
+  gap: 10px;
+  padding: 13px 0;
+}
+
+.Menu-description {
+  flex: 1;
+  min-width: 0;
+}
+
+.Menu-description h4 {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin: 0 0 5px;
+}
+
+.Menu-description p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.Menu-price {
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+/* Menu information */
+
+.Menu-info {
+  padding: 15px;
+  gap: 15px;
+  text-align: center;
+}
+
+.Menu-info p {
+  font-size: 0.85rem;
+}
+
+/* Print button */
+
+.Menu-info .print-menu {
+  justify-content: center;
+  padding: 12px;
+}
+
 
 
 
@@ -1461,5 +1570,60 @@ main {
 	gap: 5px;
 	padding: 20px;
 }
+
+}
+
+
+
+
+/* PRINT MENU */
+@media print {
+
+    /* Hide unnecessary elements */
+    header,
+    footer,
+    .hero,
+    .information-allergy,
+    .booking-invitation,
+    .Menu-card img,
+    .print-menu,
+		.content-home-page-section,
+		.services-grid,
+		.offer,
+		.find-us-container,
+		.call-to-action {
+      display: none;
+    }
+
+    /* Show only the menu */
+    main {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+
+    .printed-Menu {
+      margin: 0;
+      padding: 0;
+      background: white;
+    }
+
+    .printed-catering-Menu {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+
+    .Menu-categories {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .Menu-card {
+      break-inside: avoid;
+      box-shadow: none;
+      border: none;
+    }
 
 }
