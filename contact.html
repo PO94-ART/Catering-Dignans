@@ -97,7 +97,7 @@
 					 Register your details first.	
 				</p>
 
-				<a href="contact.html" class="button">Create your catering now
+				<a href="order.html" class="button">Create your catering now
 						<i class="fa-solid fa-chevron-right"
        			aria-hidden="true"></i>
 				</a>
@@ -112,10 +112,144 @@
 
 		<div class="enquiry&contact-details">
 
-			<div class="general-enquiry-form">
+			
+		<div class="general-enquiry-form">
 
-			</div>
+			<h2>Send us a message</h2>
 
+			<p class="form-intro">
+					A question about our food, services or your next occasion?
+					Tell us a little more.
+			</p>
+
+			<p class="required-note">
+					All fields are required unless marked optional.
+			</p>
+
+			<form class="enquiry-form">
+
+				<!-- Name and email -->
+				<div class="form-row">
+
+					<div class="form-group">
+							<label for="full-name">Full name</label>
+							<input
+									type="text"
+									id="full-name"
+									name="full-name"
+									placeholder="Your full name"
+									required>
+					</div>
+
+					<div class="form-group">
+							<label for="email-address">Email address</label>
+							<input
+									type="email"
+									id="email-address"
+									name="email"
+									placeholder="you@company.co.uk"
+									required>
+					</div>
+
+				</div>
+
+				<!-- Phone and enquiry type -->
+				<div class="form-row">
+
+					<div class="form-group">
+							<label for="phone-number">
+									Phone number (optional)
+							</label>
+							<input
+									type="tel"
+									id="phone-number"
+									name="phone"
+									placeholder="Your contact number">
+					</div>
+
+					<div class="form-group">
+							<label for="enquiry-type">What can we help with?</label>
+							<select id="enquiry-type" name="enquiry-type" required>
+									<option value="">Select an enquiry</option>
+									<option value="General enquiry">General enquiry</option>
+									<option value="Catering enquiry">Catering enquiry</option>
+									<option value="Menu and prices">Menu and prices</option>
+									<option value="Existing booking">Existing booking</option>
+							</select>
+					</div>
+
+				</div>
+
+				<!-- Event date and guest numbers -->
+					<div class="form-row">
+
+						<div class="form-group">
+								<label for="event-date">
+										Event date (optional)
+								</label>
+								<input
+										type="date"
+										id="event-date"
+										name="event-date">
+						</div>
+
+						<div class="form-group">
+								<label for="guest-numbers">
+										Guest numbers (optional)
+								</label>
+								<input
+										type="number"
+										id="guest-numbers"
+										name="guest-numbers"
+										min="1"
+										placeholder="Approximate number">
+						</div>
+
+					</div>
+
+					<!-- Message -->
+					<div class="form-group message-group">
+							<label for="message">Your message</label>
+							<textarea
+									id="message"
+									name="message"
+									rows="5"
+									placeholder="Tell us about your enquiry, occasion or dietary requirements."
+									required></textarea>
+					</div>
+
+					<p class="form-help">
+							For an existing booking, include your order reference.
+							Please don't include passwords or payment details.
+					</p>
+
+					<!-- Privacy checkbox -->
+					<div class="consent-group">
+							<input
+									type="checkbox"
+									id="consent"
+									name="consent">
+
+							<label for="consent">
+									I'm happy for Dignans to use my details to reply to this enquiry.
+							</label>
+					</div>
+
+					<button type="submit" class="enquiry-submit">
+							Create enquiry email
+							<i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+					</button>
+
+					<p class="form-footer-note">
+							Review your message in your email app before sending.
+							An enquiry does not confirm a catering booking.
+					</p>
+
+			</form>
+
+		</div>
+
+		<!-- Contact Team -->
 			<div class="contact-service-information">
 
 				<div class="contact-team">
@@ -216,12 +350,12 @@
 
 				<div class="registration">
 
-					<a href="contact.html" class="button-offer">Register to book
+					<a href="signIn.html" class="button-offer">Register to book
 						<i class="fa-solid fa-chevron-right"
        			aria-hidden="true"></i>
 					</a>
 
-					<a href="contact.html" class="button-offer">Sign in to repeat an order
+					<a href="signIn.html" class="button-offer">Sign in to repeat an order
 						<i class="fa-solid fa-chevron-right"
        			aria-hidden="true"></i>
 					</a>
