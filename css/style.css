@@ -3,8 +3,8 @@
 }
 
 @font-face {
-	font-family: 'Lora';
-	src: url('../font/Lora-VariableFont_wght.ttf') format('truetype');
+	font-family: 'Quicksand';
+	src: url('../font/Quicksand-VariableFont_wght.ttf') format('truetype');
 }
 
 html {
@@ -14,8 +14,8 @@ html {
 /* home page styles */
 
 body {
-	font-family: 'Lora', serif;
-	background-color: #F7F5ED;	
+	font-family: 'Quicksand', serif;
+	background-color: #ffffff;	
 }
 
 .container.header-layout {
@@ -86,14 +86,14 @@ main {
 }
 
 .section-label {
-	line-height: 1.5;
-	font-weight: 400;
+	font-size: 1.2rem;
+	font-weight: 500;
 	color: #A05238;
 	margin-bottom: 0.5rem;
 }
 
 .hero-content h1 {
-	font-size: 3rem;
+	font-size: 3.5rem;
 	line-height: 1.5;
 	font-weight: 500;
 	color: #203C30;
@@ -117,8 +117,8 @@ main {
 .button {
 	display: inline-block;
 	padding: 0.75rem 1.5rem;
-	background-color: #A3B18A;
-	color: #203C30;
+	background-color: #283C33;
+	color: #f7f5ed;
 	font-size: 1rem;
 	font-weight: 500;
 	text-decoration: none;
@@ -153,8 +153,10 @@ main {
 	/* margin-bottom: 20px; */
 }
 
+
+
 .home-page-heading h2 {
-	font-size: 2.2rem;
+	font-size: 2.5rem;
 	font-weight: 500;
 	color: #203C30;
 }
@@ -208,7 +210,7 @@ main {
 }
 
 .menu-section h2 {
-  font-size: 2rem;
+  font-size: 2.5rem;
 	font-weight: 500;
 	line-height: 1.5;
   color: #203C30;
@@ -233,7 +235,7 @@ main {
     background: none;
     border: none;
     color: #203C30;
-    font-family: 'Lora', serif;
+    font-family: 'Quicksand', serif;
     font-size: 1rem;
     cursor: pointer;
 }
@@ -254,8 +256,8 @@ main {
 
 .menu-card {
   flex: 1 1 250px;
-  background-color: #FFFDF8;
-  border: 1px solid #E5E2D8;
+  background-color: #f7f5ed;
+  border: 2px solid #E5E2D8;
   border-radius: 12px;
   padding: 15px;
 }
@@ -353,7 +355,7 @@ main {
 }
 
 .find-us-content-wrap h2 {
-	font-size: 2.2rem;
+	font-size: 2.5rem;
 	font-weight: 500;
 	color: #203C30;
 	margin: 0 0 20px 0;
@@ -423,7 +425,7 @@ main {
 
 .cta-content {
 	
-	background-color: #1f362c;
+	background-color: #283C33;
 	color: #F7F5ED;
 	padding: 30px 20px;
 	border-radius: 20px;
@@ -443,7 +445,7 @@ main {
 }
 
 .cta-content h2 {
-	font-size: 1.5rem;
+	font-size: 2.5rem;
 	font-weight: 400;
 	color: #f7f5ed;
 	margin: 0;
@@ -459,8 +461,8 @@ main {
 .button-cta {
 	display: inline-block;
 	padding: 0.75rem 1.5rem;
-	background-color: #A3B18A;
-	color: #203C30;
+	background-color: #f7f5ed;
+	color: #283C33;
 	font-size: 1rem;
 	font-weight: 500;
 	text-decoration: none;
@@ -762,7 +764,7 @@ main {
     background: none;
     border: none;
     color: #203C30;
-    font-family: 'Lora', serif;
+    font-family: 'Quicksand', serif;
     font-size: 1rem;
     cursor: pointer;
 }
@@ -884,8 +886,8 @@ footer {
 }
 
 .site-info h2 {
-  font-size: 2rem;
-  font-weight: 400;
+  font-size: 2.5rem;
+  font-weight: 500;
     /* margin-bottom: 12px; */
   max-width: 260px;
 }
@@ -1049,7 +1051,7 @@ main {
 	background: none;
 	border: none;
 	color: #203C30;
-	font-family: 'Lora', serif;
+	font-family: 'Quicksand', serif;
 	font-size: 1rem;
 	cursor: pointer;
 }
@@ -1216,7 +1218,7 @@ main {
 /* OFFER */
 
 .offer-container {
-	flex-direction: column;
+	flex-direction: column-reverse;
 	gap: 15px;
 	margin-top: 30px;
 	margin-bottom: 50px;
